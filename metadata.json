@@ -1,0 +1,9 @@
+
+{
+  "name": "Data Crunch Analytics Kenya",
+  "description": "Premium football analytics and predictions platform focusing on the Kenyan Premier League and global football data.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
